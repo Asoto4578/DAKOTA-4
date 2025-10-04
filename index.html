@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Fashion Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="home_styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.jpeg" alt="Logo">
+    </div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart <i class="fa fa-shopping-cart"></i></a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Carrusel Bootstrap -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="chcio1.jpeg" class="d-block w-100" alt="Moda 1">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Nueva Colección</h5>
+            <p>Explora lo último en moda urbana.</p>
+            <a href="#" class="btn btn-primary">Comprar ahora</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="chica2.jpeg" class="d-block w-100" alt="Moda 2">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Estilo Casual</h5>
+            <p>Comodidad y elegancia en un solo look.</p>
+            <a href="#" class="btn btn-primary">Comprar ahora</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="chico3.jpeg" class="d-block w-100" alt="Moda 3">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Ofertas Exclusivas</h5>
+            <p>Aprovecha descuentos por tiempo limitado.</p>
+            <a href="#" class="btn btn-primary">Comprar ahora</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <section class="promo">
+      <h2>ENVIO GRATIS <i class="fa fa-map-marker-alt"></i></h2>
+    </section>
+
+    <section class="social">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Fashion Store. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
